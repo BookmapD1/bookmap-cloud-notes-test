@@ -1,0 +1,9 @@
+Symbol,Price Level,Note,Foreground Color,Background Color,Text Alignment,Draw Note Price Horizontal Line
+ESZ6.CME@BMD,7352.5,Note 1 - top of range,#FFFFFF,#C62828,left,TRUE
+ESZ6.CME@BMD,7352,Note 2 - liquidity 7352,black,yellow,center,
+ESZ6.CME@BMD,7351,Note 3 - liquidity 7351,#000000,#FFB74D,right,TRUE
+ESZ6.CME@BMD,7350,Note 4 - round 7350,#FFFFFF,#6A1B9A,center,TRUE
+ESZ6.CME@BMD,7349.5,Note 5 - last trade 7349.5,#FFFFFF,#1565C0,left,TRUE
+ESZ6.CME@BMD,7348.75,"Note 6 - comma, test",white,green,right,
+ESZ6.CME@BMD,7347.5,"Note 7 - quotes ""test""",#000000,#C0C0C0,center,TRUE
+ESZ6.CME@BMD,7346.5,Note 8 - bottom of range,#FFFFFF,#2E7D32,left,
