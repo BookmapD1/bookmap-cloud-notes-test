@@ -1,1 +1,6 @@
-
+#automap RITHMIC,,,,,,,
+Symbol,Price Level,Note,Foreground Color,Background Color,Text Alignment,Diameter,Draw Note Price Horizontal Line
+ESZ6,7360,Automap 1 - resistance,#ffffff,#C62828,left,,
+ESZ6,7355,Automap 2 - level,#000000,#FFEB3B,center,,
+ESZ6,7350,Automap 3 - round,#ffffff,#6A1B9A,right,,
+ESZ6,7345,Automap 4 - support,#ffffff,#2E7D32,left,,TRUE
