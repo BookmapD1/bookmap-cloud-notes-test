@@ -1,5 +1,5 @@
 Symbol,Price Level,Note,Foreground Color,Background Color,Text Alignment,Draw Note Price Horizontal Line
-ESZ6.CME@BMD,7352.5,Note 1 - top of range,#FFFFFF,#C62828,left,TRUE
+ESZ6.CME@BMD,7352.5,Note 1 - top of range update Github,#FFFFFF,#C62828,left,TRUE
 ESZ6.CME@BMD,7352,Note 2 - liquidity 7352,black,yellow,center,
 ESZ6.CME@BMD,7351,Note 3 - liquidity 7351,#000000,#FFB74D,right,TRUE
 ESZ6.CME@BMD,7350,Note 4 - round 7350,#FFFFFF,#6A1B9A,center,TRUE
